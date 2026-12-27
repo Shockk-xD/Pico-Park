@@ -42,6 +42,8 @@ Local play does not require a Photon connection. Online play requires a configur
 
 ![Game screenshot 3](docs/screenshots/Screenshot_3.png)
 
+[![Architecture diagram of shockk-xd/pico-park](https://gitdiagram.com/shockk-xd/pico-park/diagram.png)](https://gitdiagram.com/shockk-xd/pico-park?utm_source=readme&utm_medium=picture)
+
 ## Credits
 
 PICO PARK is the original game that inspired this project. This is an unofficial fan project. Third-party assets and packages remain subject to their respective licenses.
