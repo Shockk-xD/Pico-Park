@@ -42,7 +42,7 @@ Local play does not require a Photon connection. Online play requires a configur
 
 ![Game screenshot 3](docs/screenshots/Screenshot_3.png)
 
-![Architecture diagram of shockk-xd/pico-park](docs/shockk-xd-pico-park-diagram.png)
+![Architecture diagram of shockk-xd/pico-park](docs/screenshots/shockk-xd-pico-park-diagram.png)
 
 ## Credits
 
